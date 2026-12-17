@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#070b18" />
+<meta name="description" content="Discrete Math Studio — an interactive mathematical laboratory for CASPAM BS Artificial Intelligence." />
+<title>Discrete Math Studio | Complete Competition & SQL Edition · CASPAM BSAI</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="topbar shell">
+  <a class="brand" href="#home" aria-label="Discrete Math Studio home"><span class="brandmark">∑</span><span>DISCRETE MATH STUDIO<small>CASPAM · BS ARTIFICIAL INTELLIGENCE</small></span></a>
+  <nav class="nav" id="mainNav" aria-label="Main navigation"><a href="#home">Home</a><a href="#modules">Curriculum</a><a href="#labs">Laboratories</a><a href="#applications">Applications</a><a href="#database">Database & SQL</a><a href="#advanced-math">Advanced math</a><a href="#glossary">Glossary</a><a href="#problem-studio">Problems</a><a href="#algorithm-analysis">Analysis</a><a href="#whatif">What-if lab</a><a href="#proofs">Proofs</a><a href="#verification">Testing</a><a href="#viva">Viva</a></nav>
+  <div class="creator"><strong>Hafiza Bushra Batool</strong>Project Creator</div><div class="access-tools"><button type="button" id="textScaleToggle" aria-pressed="false" title="Increase reading text size">A+ Text</button></div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+</header>
+<main class="shell" id="main-content" tabindex="-1">
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow"><span class="pulse"></span> Interactive mathematics · competition edition</div>
+    <h1>Think in logic.<br/><span class="gradient">See the patterns.</span></h1>
+    <p class="hero-copy">A hands-on Discrete Mathematics laboratory where abstract ideas become visible. Build sets, test relations, rotate networks in 3D, animate algorithms, and explore how mathematical structures solve real problems.</p>
+    <div class="hero-actions"><a class="btn primary" href="#labs">Enter the laboratories ↗</a><a class="btn secondary" href="#applications">Explore real-world uses</a><button class="btn ghost" id="judgeTourBtn">Start judge tour ▶</button></div>
+    <div class="hero-foot"><div><strong>08</strong>core learning areas</div><div><strong>07+</strong>interactive labs</div><div><strong>3D</strong>rotatable models</div><div><strong>Live</strong>what-if experiments</div></div>
+  </div>
+  <div class="hero-stage" aria-label="Animated 3D mathematical cube illustration"><div class="stage-glow"></div><div class="orbit"></div><div class="hero-cube" aria-hidden="true"><div class="face front">∧</div><div class="face back">∨</div><div class="face right">⊕</div><div class="face left">∅</div><div class="face top">∈</div><div class="face bottom">∑</div></div><div class="float-card fc1"><b>LOGIC ENGINE</b><small>Truth values · equivalence</small></div><div class="float-card fc2"><b>3D GRAPH SPACE</b><small>Rotate · explore · simulate</small></div><div class="float-card fc3"><b>PROOF & REASONING</b><small>Evidence is not always proof</small></div></div>
+</section>
+<div class="stats"><div class="stat"><strong>15+</strong><span>Mathematical concepts and subtopics</span></div><div class="stat"><strong>5</strong><span>Core algorithm families</span></div><div class="stat"><strong>3D</strong><span>Interactive Canvas visualizations</span></div><div class="stat"><strong>0</strong><span>Paid APIs required</span></div></div>
+<section class="section" id="modules">
+  <div class="section-head"><div><div class="kicker">The learning map</div><h2>One studio. Every major structure.</h2></div><p>Each area connects definitions and notation to worked examples, a tool you can operate, and a practical interpretation. Select a module to open its laboratory.</p></div>
+  <div class="module-grid">
+    <article class="module-card"><span class="module-tag">01 · Logic</span><div class="module-icon">¬</div><h3>Mathematical Logic</h3><p>Propositions, predicates, quantifiers, truth tables, implication, equivalence and quantifier-negation laws.</p><a href="#labs" data-tab="logic">Open logic lab →</a></article>
+    <article class="module-card"><span class="module-tag">02 · Sets</span><div class="module-icon">◉</div><h3>Set Theory</h3><p>Membership, subsets, power sets, union, intersection, complement and Cartesian products.</p><a href="#labs" data-tab="sets">Open set explorer →</a></article>
+    <article class="module-card"><span class="module-tag">03 · Relations</span><div class="module-icon">↔</div><h3>Relations</h3><p>Ordered pairs, domain, range, reflexivity, symmetry, antisymmetry, transitivity and equivalence classes.</p><a href="#labs" data-tab="relations">Test a relation →</a></article>
+    <article class="module-card"><span class="module-tag">04 · Functions</span><div class="module-icon">f(x)</div><h3>Functions & Mappings</h3><p>Domain, codomain, range, injective, surjective and bijective mappings.</p><a href="#labs" data-tab="functions">Explore mappings →</a></article>
+    <article class="module-card"><span class="module-tag">05 · Graphs</span><div class="module-icon">⌘</div><h3>Graph Theory</h3><p>Vertices, edges, paths, adjacency structures, graph traversal, shortest paths, spanning trees and coloring.</p><a href="#labs" data-tab="graphs">Launch 3D graph lab →</a></article>
+    <article class="module-card"><span class="module-tag">06 · Counting</span><div class="module-icon">n!</div><h3>Combinatorics</h3><p>Factorials, permutations, combinations, counting principles, binomial coefficients and pigeonhole principle.</p><a href="#labs" data-tab="counting">Open counting lab →</a></article>
+    <article class="module-card"><span class="module-tag">07 · Proofs</span><div class="module-icon">∴</div><h3>Proof & Reasoning</h3><p>Direct proof, contrapositive, contradiction, induction, and set identities.</p><a href="#proofs">Visit proof center →</a></article>
+    <article class="module-card"><span class="module-tag">08 · Applications</span><div class="module-icon">◎</div><h3>Real-world Modeling</h3><p>Exam scheduling, computer network routing and database relationship modeling.</p><a href="#applications">Explore applications →</a></article>
+    <article class="module-card"><span class="module-tag">09 · Trees</span><div class="module-icon">⑂</div><h3>Trees & Traversals</h3><p>Rooted trees, binary search trees, parent-child structure, depth, leaves and traversal algorithms.</p><a href="#database">Explore tree laboratory →</a></article>
+    <article class="module-card"><span class="module-tag">10 · Data Systems</span><div class="module-icon">▤</div><h3>Relational Database Design</h3><p>Keys, constraints, normalization, SQL, relational algebra, ER diagrams and query plans.</p><a href="#database">Open database design lab →</a></article>
+  </div>
+</section>
+<section class="section" id="labs">
+  <div class="section-head"><div><div class="kicker">Operate the mathematics</div><h2>Interactive laboratories</h2></div><p>Change parameters, run a calculation, and inspect why the result follows. Finite simulations demonstrate specific inputs; general mathematical claims are supported separately in the proof center.</p></div>
+  <div class="lab-layout">
+    <aside class="lab-menu" aria-label="Laboratory modules">
+      <button class="selected" data-panel="logic"><span>01</span> Logic laboratory</button>
+      <button data-panel="sets"><span>02</span> Set explorer</button>
+      <button data-panel="relations"><span>03</span> Relation tester</button>
+      <button data-panel="functions"><span>04</span> Function mapper</button>
+      <button data-panel="graphs"><span>05</span> 3D graph simulator</button>
+      <button data-panel="counting"><span>06</span> Counting lab</button>
+    </aside>
+    <div class="lab-content">
+      <!-- LOGIC -->
+      <div class="lab-panel active" id="panel-logic">
+        <div class="panel-head"><h3>01 · Boolean logic laboratory</h3><p>Generate complete truth tables for two- or three-variable propositions and classify the result.</p></div>
+        <div class="workspace">
+          <div class="box"><h4>Build a logical experiment</h4>
+            <div class="field"><label for="logicExpr">Expression</label><select id="logicExpr"><option value="and">P ∧ Q — conjunction</option><option value="or">P ∨ Q — disjunction</option><option value="xor">P ⊕ Q — exclusive OR</option><option value="imp">P → Q — implication</option><option value="iff">P ↔ Q — biconditional</option><option value="notand">¬(P ∧ Q) — negated conjunction</option><option value="demorgan">Compare ¬(P ∧ Q) with (¬P ∨ ¬Q)</option><option value="three">(P ∧ Q) ∨ R — three variables</option><option value="taut">(P ∧ Q) → P — tautology example</option><option value="custom">Custom expression — use P, Q and R</option></select></div><div class="field hidden" id="logicCustomField"><label for="logicCustom">Your logical expression</label><input class="input" id="logicCustom" value="(P &amp; Q) -&gt; R"/><p class="hint">Use P, Q, R with parentheses and operators: ! or ¬ (NOT), &amp; or ∧ (AND), | or ∨ (OR), ^ or ⊕ (XOR), -&gt; (implication), &lt;-&gt; (biconditional). No code is executed.</p></div>
+            <div class="input-row"><div class="field"><label for="logicP">P input</label><select id="logicP"><option value="true">True (T)</option><option value="false">False (F)</option></select></div><div class="field"><label for="logicQ">Q input</label><select id="logicQ"><option value="true">True (T)</option><option value="false">False (F)</option></select></div></div>
+            <div class="field" id="logicRField"><label for="logicR">R input (three-variable expression)</label><select id="logicR"><option value="true">True (T)</option><option value="false">False (F)</option></select></div>
+            <div class="actions"><button class="btn primary" id="logicRun">Generate truth table</button><button class="btn ghost" id="logicReset">Reset</button></div>
+            <div class="divider"></div><div class="result" id="logicPointResult">Choose an expression and evaluate the selected inputs.</div>
+            <div class="learning-note"><strong>Mathematical rule:</strong> An implication P → Q is false only when P is true and Q is false. Every other truth assignment makes it true.</div>
+          </div>
+          <div class="box"><h4>Complete truth table</h4><div class="table-wrap" id="truthTable"></div><div class="divider"></div><div class="result" id="logicClass">Classification appears after calculation.</div><h5>3D Boolean cube · P, Q, R</h5><div class="canvas-wrap"><canvas id="cube3d" aria-label="Rotatable three-dimensional Boolean cube"></canvas><div class="canvas-tools"><span>Drag to rotate · each corner is one truth assignment</span><div class="actions"><button class="btn ghost small-btn" id="cubeRotate">Auto rotate: off</button><button class="btn ghost small-btn" id="cubeReset">Reset view</button></div></div></div></div>
+        </div>
+        <div class="knowledge"><div class="knowledge-card"><b>Proposition</b><p>A declarative statement that has exactly one truth value: true or false.</p></div><div class="knowledge-card"><b>Connectives</b><p>¬P is negation, P∧Q is conjunction, P∨Q is inclusive disjunction, and P⊕Q is exclusive OR.</p></div><div class="knowledge-card"><b>Implication family</b><p>For P→Q: converse Q→P, inverse ¬P→¬Q, and contrapositive ¬Q→¬P. An implication is equivalent to its contrapositive.</p></div><div class="knowledge-card"><b>Tautology · contradiction · contingency</b><p>A tautology is always true, a contradiction always false, and a contingency is true in some rows and false in others.</p></div></div>
+      </div>
+      <!-- SETS -->
+      <div class="lab-panel" id="panel-sets">
+        <div class="panel-head"><h3>02 · Set theory explorer</h3><p>Operate on finite sets and inspect an updating Venn diagram. Elements are compared as exact text values.</p></div>
+        <div class="workspace">
+          <div class="box"><h4>Define your sets</h4><div class="field"><label for="setA">Set A</label><input class="input" id="setA" value="1, 2, 3, 4"/></div><div class="field"><label for="setB">Set B</label><input class="input" id="setB" value="3, 4, 5, 6"/></div><div class="field"><label for="setU">Universal set U</label><input class="input" id="setU" value="1, 2, 3, 4, 5, 6, 7"/></div><div class="field"><label for="setOp">Operation</label><select id="setOp"><option value="union">Union · A ∪ B</option><option value="intersection">Intersection · A ∩ B</option><option value="difference">Difference · A − B</option><option value="bminus">Difference · B − A</option><option value="symmetric">Symmetric difference · A △ B</option><option value="complement">Complement · U − A</option><option value="power">Power set · P(A)</option><option value="product">Cartesian product · A × B</option><option value="subset">Test subset · A ⊆ B</option><option value="proper">Test proper subset · A ⊂ B</option></select></div><div class="actions"><button class="btn primary" id="setRun">Calculate operation</button><button class="btn ghost" id="setReset">Restore example</button></div><p class="hint">Power sets are limited to 8 elements (256 subsets) so the display remains useful. The Cartesian product is limited to 100 ordered pairs.</p></div>
+          <div class="box"><h4>Calculated result</h4><div class="result" id="setResult">Your result appears here.</div><div class="divider"></div><h4>Live Venn diagram</h4><svg class="diagram" id="setVenn" viewBox="0 0 360 220" role="img" aria-label="Venn diagram of sets A and B"></svg><p class="hint">The labels in the Venn regions are calculated from your input sets; shaded regions indicate the selected operation.</p></div>
+        </div>
+        <div class="knowledge"><div class="knowledge-card"><b>Subset & membership</b><p>A ⊆ B means every element of A is also in B. The notation x∈A means x is a member of A; ∅ is the empty set.</p></div><div class="knowledge-card"><b>Finite & infinite sets</b><p>A finite set has a countable, fixed number of elements. An infinite set is not finite; this calculator uses finite input sets.</p></div><div class="knowledge-card"><b>Power set</b><p>P(A) is the set of all subsets of A. If A has n elements, its power set has 2ⁿ elements.</p></div><div class="knowledge-card"><b>Cartesian product</b><p>A×B contains ordered pairs (a,b), with a∈A and b∈B. Order matters: (a,b) is not generally the same as (b,a).</p></div><div class="knowledge-card"><b>Subset test</b><p>The live subset controls check whether every member of A occurs in B, and whether the inclusion is proper (A≠B).</p></div></div>
+      </div>
+      <!-- RELATIONS -->
+      <div class="lab-panel" id="panel-relations">
+        <div class="panel-head"><h3>03 · Relation property tester</h3><p>Test the complete relation against its declared finite base set. The tester reports witnesses when a property fails.</p></div>
+        <div class="workspace"><div class="box"><h4>Define a finite relation</h4><div class="field"><label for="relSet">Base set</label><input class="input" id="relSet" value="1, 2, 3"/></div><div class="field"><label for="relPairs">Ordered pairs</label><textarea id="relPairs" rows="4" class="input">1,1; 2,2; 3,3; 1,2; 2,1</textarea></div><div class="actions"><button class="btn primary" id="relRun">Check all properties</button><button class="btn ghost" id="relReset">Restore example</button></div><p class="hint">Pair format: 1,2; 2,3. Every element used in a pair must belong to the base set.</p></div><div class="box"><h4>Property report</h4><div class="result" id="relResult">Reflexivity, symmetry, antisymmetry, and transitivity will be checked.</div><div class="divider"></div><div class="result" id="relClasses">Equivalence classes appear if the relation is an equivalence relation.</div></div></div>
+        <div class="knowledge"><div class="knowledge-card"><b>Equivalence relation</b><p>A relation that is reflexive, symmetric, and transitive. It partitions the base set into disjoint equivalence classes.</p></div><div class="knowledge-card"><b>Partial order</b><p>A relation that is reflexive, antisymmetric, and transitive. A partial order need not compare every pair of elements.</p></div></div>
+      </div>
+      <!-- FUNCTIONS -->
+      <div class="lab-panel" id="panel-functions">
+        <div class="panel-head"><h3>04 · Function & mapping explorer</h3><p>Check whether a mapping is a valid function, then test injectivity, surjectivity, and bijectivity.</p></div>
+        <div class="workspace"><div class="box"><h4>Define domain, codomain and mapping</h4><div class="field"><label for="funDomain">Domain</label><input class="input" id="funDomain" value="a, b, c"/></div><div class="field"><label for="funCodomain">Codomain</label><input class="input" id="funCodomain" value="1, 2, 3, 4"/></div><div class="field"><label for="funPairs">Mappings</label><textarea class="input" id="funPairs" rows="4">a->1; b->2; c->3</textarea></div><div class="actions"><button class="btn primary" id="funRun">Analyze function</button><button class="btn ghost" id="funReset">Restore example</button></div><p class="hint">Mapping format: a-&gt;1; b-&gt;2. Every domain element must have exactly one output in the codomain.</p></div><div class="box"><h4>Function analysis</h4><div class="result" id="funResult">Function classification appears here.</div><div class="divider"></div><h4>Mapping diagram</h4><svg class="diagram" id="funDiagram" viewBox="0 0 360 230" role="img" aria-label="Function mapping diagram"></svg></div></div>
+        <div class="knowledge"><div class="knowledge-card"><b>What is a function?</b><p>A function f:A→B assigns exactly one element of codomain B to every element of domain A. The range is the set of outputs actually used.</p></div><div class="knowledge-card"><b>Injective · one-to-one</b><p>Distinct domain elements map to distinct outputs. No two arrows end at the same codomain element.</p></div><div class="knowledge-card"><b>Surjective · onto</b><p>Every element of the codomain is an output of at least one domain element. A bijection is both injective and surjective.</p></div></div>
+      </div>
+      <!-- GRAPHS -->
+      <div class="lab-panel" id="panel-graphs">
+        <div class="panel-head"><h3>05 · 3D graph theory & algorithm simulator</h3><p>Build a weighted network, rotate it in three dimensions, inspect its representations, and animate a real algorithm trace.</p></div>
+        <div class="workspace">
+          <div class="box"><h4>Graph workspace</h4><div class="field"><label for="graphVertices">Vertices</label><input class="input" id="graphVertices" value="A, B, C, D, E"/></div><div class="field"><label for="graphEdges">Edges with weights</label><input class="input" id="graphEdges" value="A-B:4, A-C:2, C-B:1, B-D:5, C-D:8, C-E:10, D-E:2"/></div><div class="input-row"><div class="field"><label for="graphMode">Graph type</label><select id="graphMode"><option value="undirected">Undirected</option><option value="directed">Directed</option></select></div><div class="field"><label for="graphAlgo">Algorithm</label><select id="graphAlgo"><option value="bfs">Breadth-first search</option><option value="dfs">Depth-first search</option><option value="dijkstra">Dijkstra shortest path</option><option value="kruskal">Kruskal minimum spanning tree</option><option value="color">Greedy graph coloring</option></select></div></div><div class="input-row"><div class="field"><label for="graphStart">Start vertex</label><select id="graphStart"><option>A</option></select></div><div class="field"><label for="graphEnd">Destination</label><select id="graphEnd"><option>D</option></select></div></div><div class="actions"><button class="btn primary" id="graphRun">Run algorithm</button><button class="btn ghost" id="graphReset">Restore network</button></div><p class="hint">Edge format: A-B:4. For a directed graph, the edge is interpreted from the first vertex to the second. Dijkstra requires non-negative weights; Kruskal requires an undirected graph.</p><div class="divider"></div><div class="result" id="graphResult">Build your network and run an algorithm.</div></div>
+          <div class="box"><h4>Rotatable 3D network</h4><div class="canvas-wrap"><canvas id="graph3d" aria-label="Interactive three dimensional graph visualization"></canvas><div class="canvas-tools"><span>Drag to rotate · scroll to zoom</span><div class="actions"><button class="btn ghost small-btn" id="graphRotate">Auto rotate: off</button><button class="btn ghost small-btn" id="graphViewReset">Reset view</button></div></div></div><h5>Algorithm animation</h5><div class="trace-controls"><button class="btn secondary small-btn" id="graphPrev">← Step</button><button class="btn secondary small-btn" id="graphPlay">Play trace ▶</button><button class="btn secondary small-btn" id="graphNext">Step →</button><input type="range" id="traceRange" min="0" max="0" value="0" aria-label="Algorithm trace step"/><span class="pill" id="traceCount">0 / 0</span></div><div class="trace" id="graphTrace"><div class="trace-step">Run an algorithm to generate the trace.</div></div></div>
+        </div>
+        <div class="two-col" style="margin-top:13px"><div class="box"><h4>Adjacency matrix</h4><div class="table-wrap" id="adjMatrix">The matrix appears after a valid graph is entered.</div></div><div class="box"><h4>Adjacency list</h4><div class="result" id="adjList">The adjacency list appears here.</div></div></div>
+        <div class="learning-note"><strong>Algorithm facts:</strong> BFS finds shortest paths in an unweighted graph; DFS explores depth-first; Dijkstra is valid for non-negative edge weights; Kruskal builds a minimum spanning tree (or forest if disconnected). Greedy coloring produces a valid coloring, but not always a minimum coloring.</div>
+        <div class="knowledge" style="margin-top:12px"><div class="knowledge-card"><b>Degree, paths & cycles</b><p>In an undirected graph, the degree of a vertex is the number of incident edges. A path is a sequence of connected vertices; a cycle is a closed path.</p></div><div class="knowledge-card"><b>Connected graph & tree</b><p>A connected undirected graph has a path between every pair of vertices. A tree is connected and acyclic; a tree with n vertices has n−1 edges.</p></div><div class="knowledge-card"><b>Complete & bipartite graphs</b><p>A complete graph connects every pair of distinct vertices. A bipartite graph's vertices can be split into two sets so every edge crosses between the sets.</p></div><div class="knowledge-card"><b>Adjacency matrix & list</b><p>The matrix records whether (or how) each vertex pair is connected. The adjacency list stores the neighbors of each vertex.</p></div></div>
+      </div>
+      <!-- COUNTING -->
+      <div class="lab-panel" id="panel-counting">
+        <div class="panel-head"><h3>06 · Combinatorics & counting laboratory</h3><p>Explore exact counting calculations and the principle behind each result. Large integer outputs use BigInt.</p></div>
+        <div class="workspace"><div class="box"><h4>Choose a counting experiment</h4><div class="field"><label for="countOp">Operation</label><select id="countOp"><option value="factorial">Factorial · n!</option><option value="permutation">Permutation · nPr</option><option value="combination">Combination · nCr</option><option value="addition">Addition principle · m + n</option><option value="multiplication">Multiplication principle · m × n</option><option value="binomial">Binomial coefficient · C(n,r)</option><option value="pigeonhole">Pigeonhole principle</option><option value="inclusion">Inclusion-exclusion · |A ∪ B|</option></select></div><div class="input-row"><div class="field"><label for="countN">n / choice count A</label><input class="input" id="countN" type="number" min="0" max="100" value="6"/></div><div class="field"><label for="countR">r / choice count B</label><input class="input" id="countR" type="number" min="0" max="100" value="2"/></div></div><div class="input-row" id="countExtraRow"><div class="field"><label for="countExtra">Overlap / objects n</label><input class="input" id="countExtra" type="number" min="0" max="100000" value="1"/></div><div class="field"><label for="countBoxes">Boxes / optional</label><input class="input" id="countBoxes" type="number" min="1" max="100000" value="4"/></div></div><div class="actions"><button class="btn primary" id="countRun">Calculate</button><button class="btn ghost" id="countReset">Reset example</button></div></div><div class="box"><h4>Worked calculation</h4><div class="result" id="countResult">The formula, exact result and interpretation appear here.</div><div class="divider"></div><div class="learning-note" id="countInsight">Choose an operation to see the principle it demonstrates.</div></div></div>
+        <div class="knowledge"><div class="knowledge-card"><b>Permutation</b><p>Use when order matters. The arrangement ABC differs from BAC.</p></div><div class="knowledge-card"><b>Combination</b><p>Use when order does not matter. The group {A,B,C} is the same selection in any order.</p></div><div class="knowledge-card"><b>Binomial theorem</b><p>(x+y)ⁿ = Σ C(n,r)xⁿ⁻ʳyʳ. The coefficient C(n,r) counts the ways to choose which r factors contribute y.</p></div><div class="knowledge-card"><b>Inclusion-exclusion & pigeonhole</b><p>For two finite sets, |A∪B|=|A|+|B|−|A∩B|. If N objects are placed into k non-empty boxes, some box contains at least ⌈N/k⌉ objects.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="database">
+  <div class="section-head">
+    <div><div class="kicker">New · Relational systems and discrete structures</div><h2>Database design & relational systems lab.</h2></div>
+    <p>Translate a real requirement into a defensible schema, express it with keys and constraints, operate on sample data, reason with relational algebra, and inspect how a database engine may execute a query.</p>
+  </div>
+  <div class="learning-note"><strong>Learning cycle:</strong> Every case follows the same complete cycle: motivate the problem → formalize requirements → introduce the concept → demonstrate a model → apply it in a lab → verify the result → explain the evidence.</div>
+  <div class="db-cycle" aria-label="Complete learning cycle">
+    <div class="db-cycle-step"><b>01 · Motivate</b><span>Identify a real problem and its stakeholders.</span></div>
+    <div class="db-cycle-step"><b>02 · Formalize</b><span>Define entities, sets, rules, inputs and constraints.</span></div>
+    <div class="db-cycle-step"><b>03 · Concept</b><span>Choose the mathematical or database model.</span></div>
+    <div class="db-cycle-step"><b>04 · Demonstrate</b><span>Draw the model and explain its structure.</span></div>
+    <div class="db-cycle-step"><b>05 · Apply</b><span>Run SQL, algebra or an algorithm in the lab.</span></div>
+    <div class="db-cycle-step"><b>06 · Verify</b><span>Check outputs, constraints and edge cases.</span></div>
+    <div class="db-cycle-step"><b>07 · Evidence</b><span>Explain results, assumptions and limitations.</span></div>
+  </div>
+
+  <div class="two-col">
+    <article class="box">
+      <h4>Case study · University course registration</h4>
+      <p class="muted" style="font-size:10px">A university must store students, courses, class sections, instructors and enrollments. A student can enroll in many sections, and each section can contain many students. The system must prevent duplicate enrollment, preserve valid references and enforce capacity rules.</p>
+      <div class="divider"></div>
+      <h5>Formal requirements → design decisions</h5>
+      <ul class="db-note">
+        <li>Each student has one unique student ID and email.</li>
+        <li>Each course has a unique course code and a credit-hour range.</li>
+        <li>Each section belongs to one course and one instructor.</li>
+        <li>Enrollment is a many-to-many relationship between students and sections.</li>
+        <li>A student cannot enroll twice in the same section.</li>
+        <li>Deleting a referenced record must follow an explicit referential policy.</li>
+      </ul>
+      <div class="db-kpi"><div><b>5</b><span>core relations</span></div><div><b>Primary + foreign</b><span>key structure</span></div><div><b>1:M / M:N</b><span>relationship types</span></div></div>
+    </article>
+    <article class="box">
+      <h4>Relational data model · Key vocabulary</h4>
+      <div class="db-table-wrap"><table class="db-schema-table"><thead><tr><th>Term</th><th>Meaning in this design</th></tr></thead><tbody>
+        <tr><td><b>Relation</b></td><td>A named table, such as Student.</td></tr>
+        <tr><td><b>Tuple</b></td><td>One row describing one student or enrollment.</td></tr>
+        <tr><td><b>Attribute</b></td><td>A column such as student_id or email.</td></tr>
+        <tr><td><b>Domain</b></td><td>The allowed values and type for an attribute.</td></tr>
+        <tr><td><b>Candidate key</b></td><td>A minimal attribute set that uniquely identifies a tuple.</td></tr>
+        <tr><td><b>Primary key</b></td><td>The chosen candidate key for the relation.</td></tr>
+        <tr><td><b>Foreign key</b></td><td>An attribute set referencing a candidate/primary key elsewhere.</td></tr>
+        <tr><td><b>Constraint</b></td><td>A rule that valid database states must satisfy.</td></tr>
+      </tbody></table></div>
+      <p class="db-note">A relational table is not merely a spreadsheet: keys and constraints express identity and integrity rules that the DBMS can enforce.</p>
+    </article>
+  </div>
+
+  <div class="db-layout">
+    <article class="box">
+      <h4>Entity–relationship diagram (ERD)</h4>
+      <p class="db-note">PK = primary key · FK = foreign key. The Enrollment relation resolves the many-to-many relationship between Student and Section.</p>
+      <svg class="db-diagram" viewBox="0 0 760 365" role="img" aria-label="ER diagram of students, enrollments, sections, courses and instructors">
+        <defs><marker id="dbArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#8fa5d7" stroke-width="1.2"/></marker></defs>
+        <g stroke="#8fa5d7" stroke-width="1.6" fill="none" marker-end="url(#dbArrow)"><path d="M220 95 L285 180"/><path d="M475 70 L540 88"/><path d="M380 115 L380 145"/><path d="M285 90 L250 90 L250 307 L285 307"/></g>
+        <g font-family="system-ui" font-size="11" fill="#dce8ff" text-anchor="middle">
+          <rect x="30" y="38" width="190" height="100" rx="12" fill="#142746" stroke="#8e83ee"/><text x="125" y="61" font-weight="bold" fill="#c5bcff">STUDENT</text><text x="125" y="82">PK student_id</text><text x="125" y="99">full_name · email UNIQUE</text><text x="125" y="117" fill="#9fb3d8">1 student → many enrollments</text>
+          <rect x="285" y="25" width="190" height="90" rx="12" fill="#142746" stroke="#62d5d2"/><text x="380" y="49" font-weight="bold" fill="#7be9e2">SECTION</text><text x="380" y="69">PK section_id</text><text x="380" y="86">FK course_id · FK instructor_id</text><text x="380" y="101">term · section_no · capacity</text>
+          <rect x="540" y="38" width="190" height="100" rx="12" fill="#142746" stroke="#8e83ee"/><text x="635" y="61" font-weight="bold" fill="#c5bcff">COURSE</text><text x="635" y="82">PK course_id</text><text x="635" y="99">course_code UNIQUE · title</text><text x="635" y="117">credit_hours CHECK</text>
+          <rect x="285" y="145" width="190" height="88" rx="12" fill="#263152" stroke="#ffd17a" stroke-width="2"/><text x="380" y="169" font-weight="bold" fill="#ffd17a">ENROLLMENT</text><text x="380" y="190">PK/FK student_id</text><text x="380" y="207">PK/FK section_id</text><text x="380" y="222">enrolled_at · grade</text>
+          <rect x="285" y="270" width="190" height="75" rx="12" fill="#142746" stroke="#62d5d2"/><text x="380" y="293" font-weight="bold" fill="#7be9e2">INSTRUCTOR</text><text x="380" y="313">PK instructor_id</text><text x="380" y="330">name · email UNIQUE</text>
+        </g>
+        <g fill="#a9b5d2" font-size="9" font-family="system-ui"><text x="229" y="128">1 : M</text><text x="503" y="69">M : 1</text><text x="391" y="132">1 : M</text><text x="257" y="248">M : 1</text></g>
+      </svg>
+    </article>
+    <article class="box">
+      <h4>Data-flow diagram · From requirement to evidence</h4>
+      <p class="db-note">This flow separates conceptual design, SQL operations and physical execution so that the reasoning can be defended in a viva.</p>
+      <svg class="db-diagram" viewBox="0 0 600 365" role="img" aria-label="Data flow from users and requirements to schema, SQL, query plan and verification">
+        <defs><marker id="flowArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#8fa5d7" stroke-width="1.2"/></marker></defs>
+        <g stroke="#8fa5d7" stroke-width="1.6" fill="none" marker-end="url(#flowArrow)"><path d="M300 61 V83"/><path d="M300 125 V147"/><path d="M300 189 V211"/><path d="M300 253 V275"/><path d="M300 317 V335"/></g>
+        <g font-family="system-ui" text-anchor="middle"><rect x="105" y="18" width="390" height="43" rx="10" fill="#1b2c4c" stroke="#8e83ee"/><text x="300" y="36" font-size="12" font-weight="bold" fill="#c5bcff">USER NEEDS & BUSINESS RULES</text><text x="300" y="51" font-size="9" fill="#a9b5d2">What must the system store and protect?</text>
+        <rect x="105" y="83" width="390" height="42" rx="10" fill="#1b2c4c" stroke="#62d5d2"/><text x="300" y="100" font-size="12" font-weight="bold" fill="#7be9e2">CONCEPTUAL MODEL · ERD</text><text x="300" y="114" font-size="9" fill="#a9b5d2">Entities, relationships, cardinalities</text>
+        <rect x="105" y="147" width="390" height="42" rx="10" fill="#1b2c4c" stroke="#ffd17a"/><text x="300" y="164" font-size="12" font-weight="bold" fill="#ffd17a">RELATIONAL SCHEMA · KEYS & CONSTRAINTS</text><text x="300" y="178" font-size="9" fill="#a9b5d2">Tables, PK/FK, UNIQUE, CHECK, NOT NULL</text>
+        <rect x="105" y="211" width="390" height="42" rx="10" fill="#1b2c4c" stroke="#8e83ee"/><text x="300" y="228" font-size="12" font-weight="bold" fill="#c5bcff">SQL & RELATIONAL ALGEBRA</text><text x="300" y="242" font-size="9" fill="#a9b5d2">CREATE, INSERT, UPDATE, DELETE, SELECT, JOIN</text>
+        <rect x="105" y="275" width="390" height="42" rx="10" fill="#1b2c4c" stroke="#62d5d2"/><text x="300" y="292" font-size="12" font-weight="bold" fill="#7be9e2">PHYSICAL QUERY PLAN</text><text x="300" y="306" font-size="9" fill="#a9b5d2">Scan, index, join strategy, buffers and cost</text>
+        <text x="300" y="354" font-size="11" font-weight="bold" fill="#69e5b2">VERIFY OUTPUT · EXPLAIN EVIDENCE</text></g>
+      </svg>
+    </article>
+  </div>
+
+  <article class="box">
+    <div class="section-head" style="margin-bottom:10px"><div><div class="kicker">Schema construction</div><h3 style="font-size:19px;margin:6px 0">PostgreSQL relational schema</h3></div><span class="pill">5 normalized relations</span></div>
+    <p class="db-note">The schema uses surrogate primary keys, natural candidate-key constraints, foreign keys, domain checks and a composite key for the associative Enrollment relation. This is a defensible starting design for the stated requirements.</p>
+    <pre class="db-code" id="dbSchemaSql">CREATE TABLE students (
+  student_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  full_name  VARCHAR(100) NOT NULL,
+  email      VARCHAR(254) NOT NULL UNIQUE
+);
+
+CREATE TABLE instructors (
+  instructor_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  full_name    VARCHAR(100) NOT NULL,
+  email        VARCHAR(254) NOT NULL UNIQUE
+);
+
+CREATE TABLE courses (
+  course_id    BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  course_code  VARCHAR(12) NOT NULL UNIQUE,
+  title        VARCHAR(120) NOT NULL,
+  credit_hours SMALLINT NOT NULL CHECK (credit_hours BETWEEN 1 AND 6)
+);
+
+CREATE TABLE sections (
+  section_id    BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  course_id     BIGINT NOT NULL REFERENCES courses(course_id),
+  instructor_id BIGINT NOT NULL REFERENCES instructors(instructor_id),
+  term          VARCHAR(30) NOT NULL,
+  section_no    VARCHAR(8) NOT NULL,
+  capacity      SMALLINT NOT NULL CHECK (capacity > 0),
+  UNIQUE (course_id, term, section_no)
+);
+
+CREATE TABLE enrollments (
+  student_id BIGINT NOT NULL REFERENCES students(student_id),
+  section_id BIGINT NOT NULL REFERENCES sections(section_id),
+  enrolled_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  grade       VARCHAR(2) CHECK (grade IN ('A', 'A-', 'B+', 'B', 'B-', 'C+', 'C', 'D', 'F')),
+  PRIMARY KEY (student_id, section_id)
+);</pre>
+    <div class="actions"><button class="btn secondary small-btn" id="dbCopySchema">Copy schema SQL</button><span class="db-note" id="dbCopyFeedback" aria-live="polite">Use this schema in PostgreSQL / pgAdmin / psql; this standalone HTML does not create a server database.</span></div>
+  </article>
+
+  <div class="db-layout">
+    <article class="box">
+      <h4>SQL construction, manipulation and retrieval lab</h4>
+      <p class="db-note">Choose a SQL task to inspect its actual PostgreSQL statement and see a local teaching simulation using the sample rows. The local sample is not a live SQL engine.</p>
+      <div class="field"><label for="dbSqlTask">SQL task</label><select id="dbSqlTask" class="input">
+        <option value="students">SELECT · retrieve all students</option><option value="roster">JOIN · student course roster</option><option value="counts">GROUP BY · enrollment count by course</option><option value="unregistered">NOT EXISTS · students without enrollment</option><option value="insert">INSERT · add a student</option><option value="update">UPDATE · modify an email</option><option value="delete">DELETE · remove one enrollment</option><option value="view">CREATE VIEW · reusable course roster</option><option value="index">CREATE INDEX · support section lookups</option><option value="transaction">TRANSACTION · preserve an atomic change</option><option value="explain">EXPLAIN · inspect query plan</option>
+      </select></div>
+      <div class="actions"><button class="btn primary" id="dbRunSql">Show SQL & run sample query</button><button class="btn secondary" id="dbApplyDml">Apply demo UPDATE / DELETE</button><button class="btn ghost" id="dbResetData">Reset sample data</button></div>
+      <pre class="db-code" id="dbSqlStatement" style="max-height:220px;margin-top:10px">SELECT student_id, full_name, email
+FROM students
+ORDER BY student_id;</pre>
+      <div class="result" id="dbSqlResult" aria-live="polite">Sample query result appears here.</div>
+    </article>
+    <article class="box">
+      <h4>Manipulate the sample data</h4>
+      <p class="db-note">Insert a student and enroll them in a section. The simulator enforces unique IDs/emails and the composite enrollment key.</p>
+      <div class="field"><label for="dbNewStudentName">Student full name</label><input class="input" id="dbNewStudentName" placeholder="e.g. Noor Fatima"/></div>
+      <div class="field"><label for="dbNewStudentEmail">Student email</label><input class="input" id="dbNewStudentEmail" placeholder="noor@example.edu" type="email"/></div>
+      <div class="actions"><button class="btn secondary" id="dbAddStudent">INSERT student</button></div>
+      <div class="divider"></div>
+      <div class="field"><label for="dbEnrollStudent">Student</label><select id="dbEnrollStudent" class="input"></select></div>
+      <div class="field"><label for="dbEnrollSection">Section</label><select id="dbEnrollSection" class="input"></select></div>
+      <div class="actions"><button class="btn secondary" id="dbAddEnrollment">INSERT enrollment</button></div>
+      <div class="result" id="dbMutationFeedback" aria-live="polite">Database integrity messages appear here.</div>
+    </article>
+  </div>
+
+
+  <article class="sql-workbench" id="sql-workbench" aria-labelledby="sqlWorkbenchTitle">
+    <div class="section-head" style="margin-bottom:10px">
+      <div><div class="kicker">Actual SQL execution · browser-local database</div><h3 id="sqlWorkbenchTitle" style="font-size:21px;margin:5px 0">Interactive SQL learning workbench</h3></div>
+      <span class="sql-status" id="sqlEngineStatus" role="status" aria-live="polite">Loading SQLite WebAssembly engine…</span>
+    </div>
+    <p class="db-note">Write and execute SQL against a real SQLite database running locally in this browser tab (WebAssembly). Create tables, insert or update rows, query joins, test constraints, build indexes and inspect SQLite query plans. No account, API key or database password is used. The database exists in this tab's memory and resets when you reset it or reload the page.</p>
+    <div class="learning-note"><b>Dialect distinction:</b> this workbench executes SQLite SQL, not PostgreSQL SQL. Most teaching queries (SELECT, JOIN, GROUP BY, INSERT, UPDATE, DELETE, CREATE TABLE, constraints and indexes) are shared concepts. Use the separate PostgreSQL schema file for PostgreSQL-specific DDL; the browser workbench does not connect to a PostgreSQL server.</div>
+    <div class="input-row">
+      <div class="field"><label for="sqlPreset">Load a lesson example</label><select class="input" id="sqlPreset"><option value="select">SELECT · all students</option><option value="join">JOIN · student course roster</option><option value="group">GROUP BY · enrollment counts</option><option value="insert">INSERT · add a student</option><option value="update">UPDATE · change an email</option><option value="delete">DELETE · remove an enrollment</option><option value="constraint">Constraint test · duplicate email (expected error)</option><option value="schema">CREATE TABLE · custom example</option><option value="index">CREATE INDEX + query plan</option><option value="transaction">Transaction · atomic update</option><option value="pharma">Pharmacy batch inventory · multi-table model</option><option value="pharma-stock">Pharmacy · FEFO batch stock query</option><option value="pharma-reserve">Pharmacy · guarded stock reservation</option><option value="custom">Custom SQL starter</option></select></div>
+      <div class="field"><label for="sqlMaxRows">Maximum displayed rows</label><select class="input" id="sqlMaxRows"><option>25</option><option selected>100</option><option>250</option><option>500</option></select></div>
+    </div>
+    <label for="sqlEditor" style="display:block;font-weight:750;font-size:11px;margin:8px 0">SQL editor</label>
+    <textarea id="sqlEditor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="sqlEditorHelp">SELECT student_id, full_name, email
+FROM students
+ORDER BY student_id;</textarea>
+    <div class="sql-toolbar">
+      <button type="button" class="btn primary" id="sqlRunButton">▶ Run SQL</button>
+      <button type="button" class="btn secondary" id="sqlResetButton">Reset sample database</button>
+      <button type="button" class="btn ghost" id="sqlClearButton">Clear editor</button>
+      <button type="button" class="btn ghost" id="sqlDownloadButton">Download SQL script</button>
+      <span class="pill" id="sqlRowsChanged" aria-live="polite">Ready for a query</span>
+    </div>
+    <p class="hint" id="sqlEditorHelp">Keyboard: Ctrl+Enter (Windows/Linux) or Cmd+Enter (Mac) runs the SQL. Multiple statements separated by semicolons are supported. Use only sample data in this learning environment.</p>
+    <div class="sql-output" id="sqlOutput" role="region" aria-label="SQL query results" aria-live="polite">Query results will appear here once the SQL engine is ready.</div>
+    <div class="three-col" style="margin-top:11px">
+      <div class="knowledge-card"><b>What is genuinely executed?</b><p>SQL statements are compiled and run by SQLite's WebAssembly engine in your browser, not just mapped to preset results.</p></div>
+      <div class="knowledge-card"><b>What is not connected?</b><p>No remote PostgreSQL server, cloud database, account system or shared persistence is configured.</p></div>
+      <div class="knowledge-card"><b>How to compare with PostgreSQL?</b><p>Run the supplied PostgreSQL schema in pgAdmin or psql, then compare syntax, constraints and EXPLAIN ANALYZE output.</p></div>
+    </div>
+  </article>
+
+  <div class="db-layout">
+    <article class="box">
+      <h4>Relational algebra workbench</h4>
+      <p class="db-note">Relational algebra is a formal, closed set of operations on relations. Choose an operation and inspect the expression, output relation and interpretation.</p>
+      <div class="field"><label for="dbRaOperation">Operation</label><select class="input" id="dbRaOperation"><option value="selection">Selection · σ</option><option value="projection">Projection · π</option><option value="join">Natural / equijoin · ⋈</option><option value="difference">Set difference · −</option><option value="union">Union · ∪</option><option value="cartesian">Cartesian product · ×</option><option value="compose">Composition · select then project</option></select></div>
+      <div class="actions"><button class="btn primary" id="dbRunRa">Apply relational algebra</button></div>
+      <div class="result" id="dbRaExpression">σ credit_hours ≥ 4 (Courses)</div>
+      <div class="db-table-wrap" id="dbRaOutput"></div>
+    </article>
+    <article class="box">
+      <h4>Functional dependencies & normalization</h4>
+      <div class="knowledge-card"><b>Functional dependency</b><p>StudentID → FullName, Email. The student identifier determines the student's descriptive attributes.</p></div>
+      <div class="knowledge-card" style="margin-top:8px"><b>Course dependency</b><p>CourseID → CourseCode, Title, CreditHours.</p></div>
+      <div class="knowledge-card" style="margin-top:8px"><b>Enrollment dependency</b><p>(StudentID, SectionID) → EnrolledAt, Grade. Both key attributes are needed to identify one enrollment.</p></div>
+      <p class="db-note"><b>1NF:</b> attributes hold atomic values. <b>2NF:</b> non-key attributes depend on the whole candidate key, not part of a composite key. <b>3NF:</b> non-key attributes do not depend transitively on a key. Decomposition reduces update, insertion and deletion anomalies; always preserve required dependencies and joins.</p>
+    </article>
+  </div>
+
+  <div class="db-layout">
+    <article class="box">
+      <h4>Physical database behavior · Query-plan explorer</h4>
+      <p class="db-note">A DBMS may choose a sequential scan or an index scan. Change the hypothetical table size, selectivity and index availability to see why the plan can change.</p>
+      <div class="field"><label for="dbRowCount">Table rows: <b id="dbRowCountLabel">100,000</b></label><input class="input" id="dbRowCount" type="range" min="1000" max="1000000" step="1000" value="100000"/></div>
+      <div class="field"><label for="dbSelectivity">Rows matching filter: <b id="dbSelectivityLabel">2%</b></label><input class="input" id="dbSelectivity" type="range" min="1" max="100" step="1" value="2"/></div>
+      <div class="field"><label><input id="dbHasIndex" type="checkbox" checked style="width:auto;vertical-align:middle"/> Assume an index exists on the filtered column</label></div>
+      <div class="db-kpi"><div><b id="dbPlanChoice">Index Scan</b><span>illustrative plan</span></div><div><b id="dbSeqCost">1,000</b><span>sequential page units</span></div><div><b id="dbIndexCost">43</b><span>index page units</span></div></div>
+      <pre class="db-plan" id="dbPlanText">Illustrative query plan will appear here.</pre>
+    </article>
+    <article class="box">
+      <h4>How to investigate in a real PostgreSQL environment</h4>
+      <pre class="db-code">EXPLAIN (ANALYZE, BUFFERS)
+SELECT student_id, section_id
+FROM enrollments
+WHERE section_id = 11;
+
+CREATE INDEX idx_enrollments_section
+ON enrollments(section_id);
+
+ANALYZE enrollments;</pre>
+      <ol class="db-note">
+        <li>Create the schema in a local PostgreSQL database.</li>
+        <li>Insert a small dataset, then scale its row count.</li>
+        <li>Run EXPLAIN (ANALYZE, BUFFERS) before and after indexing.</li>
+        <li>Compare estimated rows with actual rows, execution time and shared buffer reads.</li>
+        <li>Record the environment, query, data volume and observations.</li>
+      </ol>
+      <div class="learning-note"><b>Important limitation:</b> The slider above is a transparent cost illustration, not PostgreSQL's optimizer and not a measured execution plan. Actual behavior depends on statistics, indexes, storage, cache, data distribution and the DBMS version.</div>
+    </article>
+  </div>
+
+  <div class="db-layout">
+    <article class="box">
+      <h4>Tree structures & traversal laboratory</h4>
+      <p class="db-note">A tree is a connected, acyclic graph. A rooted binary search tree orders smaller keys to the left and larger keys to the right. Build a tree and inspect its traversal sequences.</p>
+      <div class="field"><label for="dbTreeValues">Insert numeric keys (comma-separated)</label><input class="input" id="dbTreeValues" value="8, 3, 10, 1, 6, 14, 4, 7, 13"/></div>
+      <div class="actions"><button class="btn primary" id="dbBuildTree">Build binary search tree</button><button class="btn ghost" id="dbTreePre">Preorder</button><button class="btn ghost" id="dbTreeIn">Inorder</button><button class="btn ghost" id="dbTreePost">Postorder</button></div>
+      <div class="db-tree-wrap"><svg id="dbTreeSvg" viewBox="0 0 560 235" role="img" aria-label="Binary search tree visualization"></svg></div>
+      <div class="result" id="dbTreeResult">Inorder traversal of a binary search tree lists keys in ascending order.</div>
+    </article>
+    <article class="box">
+      <h4>Discrete mathematics in cryptography · Toy RSA</h4>
+      <p class="db-note">RSA illustrates primes, modular arithmetic, relatively prime integers, multiplicative inverses and modular exponentiation. Use only tiny demonstration values here.</p>
+      <div class="input-row"><div class="field"><label for="rsaP">Prime p</label><input class="input" id="rsaP" type="number" min="3" max="97" value="11"/></div><div class="field"><label for="rsaQ">Prime q</label><input class="input" id="rsaQ" type="number" min="3" max="97" value="13"/></div></div>
+      <div class="input-row"><div class="field"><label for="rsaMessage">Message integer</label><input class="input" id="rsaMessage" type="number" min="0" value="9"/></div><div class="field"><label>Public exponent e</label><input class="input" value="7 (fixed demo value)" aria-label="Public exponent e, fixed demonstration value of 7" disabled/></div></div>
+      <div class="actions"><button class="btn primary" id="rsaRun">Generate toy keys & encrypt</button></div>
+      <div class="result" id="rsaResult">Choose two distinct small primes and run the demonstration.</div>
+      <p class="db-note"><b>Security warning:</b> Small-prime textbook RSA is educational only. It is not secure, does not use padding and must never protect real data.</p>
+    </article>
+  </div>
+
+  <h3 style="font-size:17px;margin:22px 0 8px">How discrete structures support computing</h3>
+  <div class="db-application-grid">
+    <article class="db-application"><b>Formal verification</b><p>Propositions, predicates, state-transition graphs and invariants help reason about whether finite-state systems reach forbidden states.</p></article>
+    <article class="db-application"><b>Databases</b><p>Sets and relations form the relational model; keys, dependencies, algebra and constraints support reliable data systems.</p></article>
+    <article class="db-application"><b>Artificial intelligence</b><p>Graphs represent knowledge and search spaces; sets represent feature collections; relations encode facts and dependencies.</p></article>
+    <article class="db-application"><b>Cryptography</b><p>Prime numbers, modular arithmetic, permutations and number-theoretic structure underpin public-key cryptographic ideas.</p></article>
+  </div>
+  <div class="db-layout">
+    <article class="box">
+      <h4>Formal verification case · Reachability</h4>
+      <p class="db-note">Model a finite program or protocol as a directed state-transition graph. A safety property says that no reachable state violates the invariant. Exhaustive traversal can verify a finite model, provided the state space and transition relation are modeled correctly.</p>
+      <div class="formula">Initial state → transitions → reachable states → invariant check</div>
+      <p class="db-note">This connects propositional logic, sets of states, relations, graph traversal and proof obligations. A finite successful test is evidence for the modeled system, not automatically a proof about every possible real-world implementation.</p>
+    </article>
+    <article class="box">
+      <h4>Algorithm analysis · choose a structure for the problem</h4>
+      <div class="db-table-wrap"><table><thead><tr><th>Structure / algorithm</th><th>Role</th><th>Typical analysis</th></tr></thead><tbody>
+        <tr><td>BFS / DFS</td><td>Reachability, unweighted search</td><td>O(V + E)</td></tr>
+        <tr><td>Dijkstra</td><td>Non-negative weighted shortest path</td><td>Depends on priority-queue implementation</td></tr>
+        <tr><td>Kruskal</td><td>Minimum spanning tree</td><td>O(E log E)</td></tr>
+        <tr><td>Tree traversal</td><td>Visit every node once</td><td>O(n)</td></tr>
+        <tr><td>Set membership</td><td>Test membership / remove duplicates</td><td>Expected O(1) with hash sets</td></tr>
+      </tbody></table></div>
+      <p class="db-note">Analyze input size, representation, constraints and worst-case behavior before choosing an algorithm. Complexity claims depend on the implementation and data structure used.</p>
+    </article>
+  </div>
+</section>
+
+
+<section class="section" id="advanced-math">
+  <div class="section-head"><div><div class="kicker">Expanded academic curriculum</div><h2>Predicate logic, quantifiers & recurrence relations.</h2></div><p>Extend propositional logic to statements about objects, and use recurrence relations to define sequences recursively. Each tool makes its assumptions and finite domain explicit.</p></div>
+  <div class="new-section-grid">
+    <article class="box">
+      <div class="kicker">Interactive formal logic</div><h3 style="margin:5px 0 8px">Predicate & quantifier explorer</h3>
+      <p class="muted">Choose a finite domain and predicate. Compare universal and existential claims, inspect witnesses or counterexamples, and test quantifier-negation laws.</p>
+      <div class="field"><label for="quantDomain">Finite domain (comma-separated integers)</label><input class="input" id="quantDomain" value="1, 2, 3, 4, 5, 6" aria-describedby="quantDomainHelp"/></div>
+      <div class="field"><label for="quantPredicate">Predicate P(x)</label><select class="input" id="quantPredicate"><option value="even">P(x): x is even</option><option value="positive">P(x): x is positive</option><option value="gt3">P(x): x &gt; 3</option><option value="prime">P(x): x is prime</option><option value="square">P(x): x is a perfect square (x ≥ 0)</option></select></div>
+      <div class="actions"><button class="btn primary" id="quantRun">Evaluate quantifiers</button><button class="btn ghost" id="quantExample">Load example</button></div>
+      <p class="hint" id="quantDomainHelp">This is finite-domain evaluation. A successful finite experiment is not by itself a proof over all integers.</p>
+      <div class="lab-result" id="quantResult" aria-live="polite">Select a predicate and evaluate the finite domain.</div>
+      <div class="knowledge-card" style="margin-top:10px"><b>Quantifier negation laws</b><p class="math-formula">¬∀x P(x) ≡ ∃x ¬P(x)</p><p class="math-formula">¬∃x P(x) ≡ ∀x ¬P(x)</p><p class="muted">Negating “every element has a property” means at least one counterexample exists.</p></div>
+    </article>
+    <article class="box">
+      <div class="kicker">Recursive sequence laboratory</div><h3 style="margin:5px 0 8px">Recurrence relation explorer</h3>
+      <p class="muted">Generate a sequence from initial conditions and a recurrence rule. Compare the recurrence with its first terms and a closed-form observation where one is supplied.</p>
+      <div class="field"><label for="recurrenceMode">Recurrence family</label><select class="input" id="recurrenceMode"><option value="linear">First-order: aₙ = r·aₙ₋₁ + c</option><option value="fibonacci">Fibonacci: Fₙ = Fₙ₋₁ + Fₙ₋₂</option><option value="triangular">Triangular numbers: Tₙ = Tₙ₋₁ + n</option></select></div>
+      <div class="input-row"><div class="field"><label for="recurrenceA0">Initial term a₀</label><input class="input" id="recurrenceA0" type="number" value="0"/></div><div class="field"><label for="recurrenceR">Multiplier r</label><input class="input" id="recurrenceR" type="number" value="2"/></div><div class="field"><label for="recurrenceC">Constant c</label><input class="input" id="recurrenceC" type="number" value="1"/></div></div>
+      <div class="field"><label for="recurrenceN">Generate through n = <b id="recurrenceNLabel">8</b></label><input class="input" id="recurrenceN" type="range" min="1" max="20" value="8"/></div>
+      <div class="actions"><button class="btn primary" id="recurrenceRun">Generate sequence</button><button class="btn ghost" id="recurrenceReset">Reset</button></div>
+      <div class="lab-result" id="recurrenceResult" aria-live="polite">Sequence output appears here.</div>
+      <p class="hint">For aₙ = 2aₙ₋₁ + 1 with a₀ = 0, the first terms are 0, 1, 3, 7, 15, … and the closed form is aₙ = 2ⁿ − 1. The formula can be proved by induction.</p>
+    </article>
+  </div>
+  <div class="box" style="margin-top:14px">
+    <h3 style="margin:0 0 8px;font-size:18px">More syllabus connections</h3>
+    <div class="term-grid">
+      <div class="knowledge-card"><b>Predicate logic</b><p>Variables, predicates, domains, free and bound variables, nested quantifiers.</p></div>
+      <div class="knowledge-card"><b>Quantified statements</b><p>Universal (∀), existential (∃), uniqueness (∃!) and counterexamples.</p></div>
+      <div class="knowledge-card"><b>Recurrence relations</b><p>Initial conditions, recursive definitions, iteration, characteristic patterns and induction.</p></div>
+      <div class="knowledge-card"><b>Sequences and series</b><p>Arithmetic and geometric sequences, finite sums and recurrence-defined sequences.</p></div>
+      <div class="knowledge-card"><b>Algorithm reasoning</b><p>Preconditions, loop invariants, termination arguments and postconditions.</p></div>
+      <div class="knowledge-card"><b>Discrete applications</b><p>Database integrity, AI search graphs, verification state spaces and cryptographic arithmetic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="glossary">
+  <div class="section-head"><div><div class="kicker">Reference center</div><h2>Mathematical glossary & formula guide.</h2></div><p>Search definitions across the studio. Each entry states its notation, assumptions and a short example so that terms can be used accurately in the viva.</p></div>
+  <div class="box">
+    <div class="field"><label for="glossarySearch">Search terms, formulas or topics</label><input class="input" id="glossarySearch" placeholder="Try: injective, recurrence, degree, primary key…" aria-describedby="glossaryCount"/></div>
+    <div class="actions"><span class="pill" id="glossaryCount" aria-live="polite">Glossary entries</span><button class="btn ghost small-btn" id="glossaryClear">Clear search</button></div>
+    <div class="term-grid" id="glossaryGrid" style="margin-top:12px"></div>
+    <p class="hint" style="margin-top:12px">Notation is interpreted within the stated domain. For example, the complement Aᶜ depends on a chosen universal set U, and the validity of Dijkstra's algorithm depends on non-negative edge weights.</p>
+  </div>
+</section>
+
+<section class="section" id="problem-studio">
+  <div class="section-head"><div><div class="kicker">Progressive learning cycle</div><h2>Problem-solving studio.</h2></div><p>Start with a basic problem, then move to intermediate and advanced cases. Reveal the reasoning step by step, and check the final result rather than memorizing an answer.</p></div>
+  <div class="problem-workspace">
+    <article class="box">
+      <h3 style="margin:0 0 9px;font-size:17px">Choose a problem</h3>
+      <div class="field"><label for="problemLevel">Difficulty</label><select class="input" id="problemLevel"><option value="Basic">Basic</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option></select></div>
+      <div class="field"><label for="problemTopic">Topic</label><select class="input" id="problemTopic"><option value="All">All topics</option><option value="Logic">Logic & quantifiers</option><option value="Sets">Sets</option><option value="Counting">Counting</option><option value="Relations">Relations</option><option value="Recurrence">Recurrence</option><option value="Graphs">Graphs & algorithms</option></select></div>
+      <div class="field"><label for="problemSelect">Problem</label><select class="input" id="problemSelect"></select></div>
+      <div class="actions"><button class="btn primary" id="problemLoad">Load problem</button></div>
+      <div class="knowledge-card" style="margin-top:12px"><b>Recommended method</b><p>Identify the domain and assumptions → choose a definition or theorem → show each valid inference → calculate → verify the answer.</p></div>
+    </article>
+    <article class="box">
+      <div class="kicker" id="problemMeta">Basic · Logic</div><h3 id="problemTitle" style="font-size:19px;margin:6px 0">Problem title</h3>
+      <p class="problem-copy muted" id="problemPrompt">Choose a problem to begin.</p>
+      <div class="proof-progress"><span id="problemProgress"></span></div>
+      <div class="actions"><button class="btn secondary" id="problemPrev" disabled>← Previous step</button><button class="btn primary" id="problemNext">Reveal next step →</button><button class="btn ghost" id="problemAll">Show all steps</button><button class="btn ghost" id="problemReset">Restart</button></div>
+      <div id="problemSteps" aria-live="polite" style="margin-top:10px"><p class="hint">The worked solution will appear here step by step.</p></div>
+      <div class="lab-result" id="problemAnswer" style="margin-top:10px">Final verification appears after the last step.</div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="algorithm-analysis">
+  <div class="section-head"><div><div class="kicker">Algorithm analysis</div><h2>Compare complexity, not just outputs.</h2></div><p>Compare the growth of common algorithms and understand their assumptions. The graph is a normalized theoretical illustration of asymptotic growth, not a timing benchmark on your computer.</p></div>
+  <div class="two-col">
+    <article class="box">
+      <h3 style="margin:0 0 8px;font-size:17px">Complexity growth visualizer</h3>
+      <div class="field"><label for="complexityN">Input size n: <b id="complexityNLabel">100</b></label><input class="input" type="range" id="complexityN" min="10" max="500" step="10" value="100"/></div>
+      <div class="analysis-canvas-wrap"><canvas id="complexityCanvas" width="900" height="420" role="img" tabindex="0" aria-label="Theoretical complexity growth chart comparing logarithmic, linear, n log n, and quadratic growth"></canvas></div>
+      <div class="actions" style="margin-top:9px"><span class="topic-chip">O(log n)</span><span class="topic-chip">O(n)</span><span class="topic-chip">O(n log n)</span><span class="topic-chip">O(n²)</span></div>
+      <p class="hint">Curves are normalized to fit one chart. They show relative growth, not exact operation counts or measured execution times.</p>
+    </article>
+    <article class="box">
+      <h3 style="margin:0 0 8px;font-size:17px">Algorithm comparison table</h3>
+      <div class="db-table-wrap"><table class="report-table"><thead><tr><th>Algorithm</th><th>Time complexity</th><th>Space</th><th>Assumption / use</th></tr></thead><tbody>
+        <tr><td>Linear search</td><td>O(n)</td><td>O(1)</td><td>Works on unsorted sequence.</td></tr>
+        <tr><td>Binary search</td><td>O(log n)</td><td>O(1)</td><td>Input must be sorted; iterative version.</td></tr>
+        <tr><td>BFS / DFS</td><td>O(V + E)</td><td>O(V)</td><td>Adjacency-list representation.</td></tr>
+        <tr><td>Dijkstra (this website)</td><td>O(V² + E)</td><td>O(V + E)</td><td>Non-negative weights; linear scan for next vertex.</td></tr><tr><td>Dijkstra (binary heap variant)</td><td>O((V + E) log V)</td><td>O(V + E)</td><td>Alternative implementation using a priority queue.</td></tr>
+        <tr><td>Kruskal</td><td>O(E log E)</td><td>O(V + E)</td><td>Undirected weighted graph; disjoint sets.</td></tr>
+        <tr><td>Greedy coloring (degree order)</td><td>O(E + V log V)</td><td>O(V + E)</td><td>Produces a valid coloring; not always minimum.</td></tr>
+        <tr><td>Nested pair scan</td><td>O(n²)</td><td>O(1)</td><td>Illustrative comparison of quadratic growth.</td></tr>
+      </tbody></table></div>
+      <div class="learning-note" style="margin-top:10px"><b>Implementation note:</b> the comparison states standard theoretical bounds for the listed algorithm variants. Actual performance also depends on graph representation, data distribution, implementation and hardware. Do not confuse the bound for a binary-heap Dijkstra implementation with a simple array-based implementation.</div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="applications">
+  <div class="section-head"><div><div class="kicker">Mathematics solving real problems</div><h2>Application & simulation center.</h2></div><p>These are not static case studies. Change the conflict graph, run the coloring algorithm, and see a proposed exam timetable generated from your own inputs.</p></div>
+  <div class="application-grid">
+    <article class="app-card"><div class="mini">01 · Graph coloring</div><h3>University exam timetabling</h3><p>Each exam is a vertex. An edge means two exams share students and cannot be scheduled in the same time slot.</p><div class="field"><label for="examNames">Examinations</label><input class="input" id="examNames" value="Calculus, Discrete Math, Programming, Physics, Artificial Intelligence"/></div><div class="field"><label for="examConflicts">Conflicts (exam A | exam B; separated by semicolons)</label><textarea class="input" id="examConflicts" rows="3">Calculus|Physics; Calculus|Discrete Math; Discrete Math|Programming; Programming|Artificial Intelligence; Physics|Artificial Intelligence</textarea></div><div class="actions"><button class="btn primary" id="timetableRun">Generate timetable</button><button class="btn ghost" id="timetableReset">Reset</button></div><div class="result" id="timetableResult" style="margin-top:10px">Run the coloring algorithm to create a conflict-free schedule.</div><div class="learning-note">The simulator uses greedy coloring in the supplied exam order. The result is a valid schedule if all entered conflicts are correctly represented, but it is not guaranteed to use the globally minimum number of slots.</div></article>
+    <article class="app-card"><div class="mini">02 · Weighted graph</div><h3>Computer network routing</h3><p>Routers are vertices and connection costs are weighted edges. Dijkstra's algorithm finds a least-cost route when edge weights are non-negative.</p><div class="result"><strong>Try this in the 3D Graph Simulator:</strong><p>Set vertices to Router A, Router B, Router C, Router D. Add edges A-B:4, A-C:2, C-B:1, B-D:5, C-D:8. Select Dijkstra, start A, destination D, then play the trace.</p><strong>Interpretation:</strong> The selected route minimizes the sum of edge weights, not necessarily the number of hops.</div></article>
+    <article class="app-card"><div class="mini">03 · Relations & functions</div><h3>Database relationship modeling</h3><p>Sets can model entity collections, and relations can model associations between them. Function constraints model one-to-one or many-to-one mappings.</p><div class="result"><strong>Example model:</strong><p>Let S = {Student 1, Student 2} and C = {AI, Mathematics}. An enrollment relation E ⊆ S × C may contain (Student 1, AI), (Student 1, Mathematics), and (Student 2, AI).</p><strong>Interpretation:</strong> A student may enroll in multiple courses, so enrollment is generally a relation, not necessarily a function from students to courses.</div></article>
+    <article class="app-card"><div class="mini">04 · Relational integrity & constraints</div><h3>Pharmaceutical batch inventory and distribution</h3><p>Model products, warehouses, batches, customers, invoices and order lines. The example connects relational design with set-based stock checks, integrity constraints and delivery-network graphs.</p><div class="result"><b>Defensible database rules</b><ul class="db-note"><li>Product SKU and invoice number are UNIQUE.</li><li>Each batch references one product and warehouse through foreign keys.</li><li>Expiry date must be later than manufacture date.</li><li>Stock quantity and order quantity cannot be negative; order quantity must be positive.</li><li>A customer balance must not exceed the approved credit limit.</li><li>Invoice lines use a composite key to prevent duplicate batch lines on one invoice.</li></ul><b>Application constraint:</b><p>Stock reservation must be transactional: subtract requested quantity only when available stock is sufficient. Expiry-based stock rotation can be demonstrated by ordering batches by expiry date (FEFO). A real system must also handle concurrent orders and audit stock movements.</p><p><strong>Try it:</strong> Load the “Pharmacy batch inventory” preset in the SQL workbench and inspect the batches, orders and credit status.</p></div></article>
+  </div>
+</section>
+<section class="section" id="whatif">
+  <div class="section-head"><div><div class="kicker">Change an input · observe a consequence</div><h2>What-if experiment laboratory.</h2></div><p>Use controlled experiments to see how one changed variable alters a mathematical result. Each result is recalculated from the supplied values.</p></div>
+  <div class="two-col">
+    <div class="box"><div class="mini kicker">Logic sensitivity</div><h3 style="font-size:15px;margin:8px 0">What changes when an input flips?</h3><p class="muted" style="font-size:10px">Explore the conditional statement P → Q. Change either truth value and watch the output update immediately.</p><div class="input-row"><div class="field"><label for="whatIfP">Premise P</label><select id="whatIfP"><option value="true">True</option><option value="false">False</option></select></div><div class="field"><label for="whatIfQ">Conclusion Q</label><select id="whatIfQ"><option value="true">True</option><option value="false">False</option></select></div></div><div class="result" id="whatIfLogic">Change P or Q to run the experiment.</div><div class="hint">Key observation: the implication fails only for P=T and Q=F.</div></div>
+    <div class="box"><div class="mini kicker">Network cost sensitivity</div><h3 style="font-size:15px;margin:8px 0">What if a network link becomes slower?</h3><p class="muted" style="font-size:10px">Change the weight of edge C–B in this sample network. The tool recalculates the shortest route from A to D and compares it with the original cost.</p><div class="field"><label for="whatIfWeight">New cost for link C–B</label><input class="input" type="number" id="whatIfWeight" min="0" max="100" step="1" value="1"/></div><div class="result" id="whatIfNetwork">The route comparison appears here.</div><div class="hint">All weights are non-negative, so Dijkstra's algorithm is applicable.</div></div>
+  </div>
+
+  <div class="whatif-grid" aria-label="Additional mathematical what-if experiments">
+    <article class="experiment-card">
+      <div class="mini kicker">Set sensitivity · live calculation</div><h3>What if a set element changes?</h3>
+      <p>Edit either finite set and choose an operation. The result, cardinalities, and overlap update immediately.</p>
+      <div class="field"><label for="xSetA">Set A (comma-separated)</label><input class="input" id="xSetA" value="1, 2, 3, 4"></div>
+      <div class="field"><label for="xSetB">Set B (comma-separated)</label><input class="input" id="xSetB" value="3, 4, 5"></div>
+      <div class="field"><label for="xSetOp">Operation</label><select id="xSetOp"><option value="union">Union A ∪ B</option><option value="intersection">Intersection A ∩ B</option><option value="difference">Difference A − B</option><option value="symmetric">Symmetric difference A △ B</option></select></div>
+      <div class="result" id="xSetResult" aria-live="polite">Change a value to run the experiment.</div>
+    </article>
+    <article class="experiment-card">
+      <div class="mini kicker">Relation sensitivity · property witnesses</div><h3>What if an ordered pair is added?</h3>
+      <p>Try adding or removing a pair and see exactly which relation properties change.</p>
+      <div class="field"><label for="xRelBase">Base set</label><input class="input" id="xRelBase" value="1, 2, 3"></div>
+      <div class="field"><label for="xRelPairs">Relation pairs (a,b; c,d)</label><textarea class="input" id="xRelPairs" rows="2">1,1; 2,2; 3,3; 1,2; 2,1</textarea></div>
+      <div class="result" id="xRelResult" aria-live="polite">Relation properties will appear here.</div>
+    </article>
+    <article class="experiment-card">
+      <div class="mini kicker">Function sensitivity · mapping rules</div><h3>What if two inputs share an output?</h3>
+      <p>Change the mapping to see how injectivity and surjectivity depend on the domain and codomain.</p>
+      <div class="field"><label for="xFunDomain">Domain</label><input class="input" id="xFunDomain" value="a, b, c"></div>
+      <div class="field"><label for="xFunCodomain">Codomain</label><input class="input" id="xFunCodomain" value="1, 2, 3"></div>
+      <div class="field"><label for="xFunPairs">Mapping (a-&gt;1; b-&gt;2)</label><textarea class="input" id="xFunPairs" rows="2">a-&gt;1; b-&gt;2; c-&gt;3</textarea></div>
+      <div class="result" id="xFunResult" aria-live="polite">Mapping classification will appear here.</div>
+    </article>
+    <article class="experiment-card">
+      <div class="mini kicker">Combinatorics · growth experiment</div><h3>What if n or r increases?</h3>
+      <p>Observe how the number of selections changes when the size of a group changes.</p>
+      <div class="input-row"><div class="field"><label for="xCountN">n</label><input class="input" id="xCountN" type="number" min="0" max="30" value="6"></div><div class="field"><label for="xCountR">r</label><input class="input" id="xCountR" type="number" min="0" max="30" value="2"></div></div>
+      <div class="field"><label for="xCountMode">Counting model</label><select id="xCountMode"><option value="combination">Combination nCr (order ignored)</option><option value="permutation">Permutation nPr (order matters)</option></select></div>
+      <div class="result" id="xCountResult" aria-live="polite">The exact count will appear here.</div>
+    </article>
+    <article class="experiment-card">
+      <div class="mini kicker">Scheduling sensitivity · graph coloring</div><h3>What if exam conflicts change?</h3>
+      <p>Add or remove a conflict edge. Greedy coloring recalculates a valid proposed timetable.</p>
+      <div class="field"><label for="xExamNames">Exam vertices</label><input class="input" id="xExamNames" value="Logic, Sets, Graphs, Programming"></div>
+      <div class="field"><label for="xExamEdges">Conflict edges (A|B; B|C)</label><textarea class="input" id="xExamEdges" rows="2">Logic|Sets; Sets|Graphs; Graphs|Programming; Programming|Logic</textarea></div>
+      <div class="result" id="xExamResult" aria-live="polite">Change a conflict to recompute the proposed schedule.</div>
+    </article>
+    <article class="experiment-card">
+      <div class="mini kicker">Real-world data model · relation as table</div><h3>Database enrollment explorer</h3>
+      <p>Model students and courses as sets, then represent enrollment as a relation E ⊆ Students × Courses.</p>
+      <div class="field"><label for="xDBStudents">Students</label><input class="input" id="xDBStudents" value="Sana, Ali, Noor"></div>
+      <div class="field"><label for="xDBCourses">Courses</label><input class="input" id="xDBCourses" value="AI, Discrete Math, Programming"></div>
+      <div class="field"><label for="xDBPairs">Enrollment pairs (Student|Course)</label><textarea class="input" id="xDBPairs" rows="2">Sana|AI; Sana|Discrete Math; Ali|Programming; Noor|AI</textarea></div>
+      <div class="result" id="xDBResult" aria-live="polite">An enrollment relation table will appear here.</div>
+    </article>
+  </div>
+</section>
+<section class="section" id="visuals">
+  <div class="section-head"><div><div class="kicker">See the structure</div><h2>Visualization & simulation principles.</h2></div><p>Visual models help build intuition. Rotate the 3D objects, play the algorithm trace, and compare intermediate states rather than looking only at a final answer.</p></div>
+  <div class="three-col">
+    <div class="box"><h4>3D mathematical cube</h4><p class="muted" style="font-size:10px">The Boolean cube has eight vertices, one for each assignment of P, Q, R. Edges join assignments that differ in exactly one variable.</p><div class="formula">2³ = 8 truth assignments</div></div>
+    <div class="box"><h4>3D graph network</h4><p class="muted" style="font-size:10px">A graph can be embedded in 3D for spatial exploration. The embedding is a visualization; graph properties depend on vertices and edges, not on the chosen coordinates.</p><div class="formula">G = (V, E)</div></div>
+    <div class="box"><h4>Animated algorithm trace</h4><p class="muted" style="font-size:10px">Each step displays state changes such as visited vertices, queue progress, distance relaxation, accepted MST edges or assigned colors.</p><div class="formula">Input → Steps → Result</div></div>
+  </div>
+
+  <div class="viz-workbench">
+    <div class="section-head" style="margin-bottom:14px"><div><div class="kicker">Competition visualization workbench</div><h2 style="font-size:25px">Explore the mathematics in motion.</h2></div><p>Switch between a 3D Boolean hypercube, your editable graph, relation matrix, function mapping, and Pascal triangle. Drag the 3D scenes to rotate them; use animation and step controls to inspect patterns.</p></div>
+    <div class="viz-toolbar">
+      <div class="field"><label for="vizMode">Visualization model</label><select id="vizMode"><option value="cube">3D Boolean hypercube · 8 truth assignments</option><option value="graph">3D graph network · current graph input</option><option value="relation">Relation matrix · current relation input</option><option value="function">Function mapping · current mapping input</option><option value="pascal">Pascal triangle · binomial coefficients</option></select></div>
+      <button class="btn primary" id="vizPlay">▶ Animate</button><button class="btn secondary" id="vizStep">Step</button><button class="btn ghost" id="vizReset">Reset view</button>
+    </div>
+    <div class="viz-stage"><canvas id="vizCanvas" width="1000" height="560" tabindex="0" role="img" aria-label="Interactive mathematical visualization canvas. Use arrow keys to rotate the three-dimensional model when the graph or Boolean cube is selected."></canvas><div id="vizSvg" role="img" aria-label="Mathematical relation or function diagram"></div></div>
+    <div class="viz-caption"><span id="vizTitle"><strong>3D Boolean hypercube</strong> · Each corner is a truth assignment for P, Q, and R.</span><span id="vizFrameLabel">Frame 1</span></div>
+    <div class="viz-bottom"><div class="result" id="vizExplanation" aria-live="polite">The Boolean cube has eight vertices. Every edge connects two assignments that differ in exactly one Boolean variable.</div><div class="result" id="vizMath" aria-live="polite"><strong>Mathematical connection</strong><p>Three Boolean variables produce 2³ = 8 possible assignments.</p></div></div>
+    <p class="hint" style="margin-top:10px">Visualization note: the 3D scene is a projected mathematical model rendered in Canvas. Rotation changes the camera view, not the underlying mathematical structure. The relation matrix and mapping diagram are generated from the current lab inputs.</p>
+  </div>
+</section>
+<section class="section" id="proofs">
+  <div class="section-head"><div><div class="kicker">Mathematical reasoning center</div><h2>A result needs a reason.</h2></div><p>Finite computations can completely verify a finite instance. A proof explains why a general statement follows from its assumptions across its stated domain.</p></div>
+  <div class="proof-grid">
+    <article class="proof-card"><h3>01 · Direct proof: even + even is even</h3><div class="formula">If a,b are even, then a+b is even.</div><ol><li>Since a and b are even, there exist integers m,n such that a = 2m and b = 2n.</li><li>Then a + b = 2m + 2n.</li><li>Factor: a + b = 2(m+n).</li><li>Because m+n is an integer, a+b is divisible by 2.</li></ol><span class="status ok">Conclusion follows from the definition of even.</span></article>
+    <article class="proof-card"><h3>02 · Contrapositive: if n² is odd, n is odd</h3><div class="formula">For every integer n: n² odd ⇒ n odd.</div><ol><li>Use the contrapositive: if n is even, then n² is even.</li><li>Let n = 2k for an integer k.</li><li>Then n² = 4k² = 2(2k²).</li><li>Since 2k² is an integer, n² is even.</li></ol><span class="status ok">The contrapositive is proved, so the original implication holds.</span></article>
+    <article class="proof-card"><h3>03 · Contradiction: √2 is irrational</h3><div class="formula">Assume √2 = a/b in lowest terms.</div><ol><li>Squaring gives a² = 2b², so a² is even and therefore a is even.</li><li>Write a = 2k. Substitution gives 4k² = 2b², so b² = 2k².</li><li>Thus b is also even.</li><li>Both a and b are divisible by 2, contradicting that a/b was in lowest terms.</li></ol><span class="status ok">Therefore √2 is irrational.</span></article>
+    <article class="proof-card"><h3>04 · Mathematical induction: sum of first n integers</h3><div class="formula">1 + 2 + ··· + n = n(n+1)/2</div><ol><li><b>Base:</b> n=1 gives 1 = 1(2)/2.</li><li><b>Assume:</b> 1+···+k = k(k+1)/2.</li><li><b>Step:</b> add k+1: k(k+1)/2 + (k+1).</li><li>Factor: (k+1)(k+2)/2, which is the formula for k+1.</li></ol><span class="status ok">The statement holds for every positive integer n.</span></article>
+    <article class="proof-card"><h3>05 · Set identity: distributive law</h3><div class="formula">A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)</div><ol><li>Take an arbitrary element x.</li><li>x belongs to the left side exactly when x∈A and (x∈B or x∈C).</li><li>By propositional distributivity, this is equivalent to (x∈A and x∈B) or (x∈A and x∈C).</li><li>This is exactly membership in the right side.</li></ol><span class="status ok">The two sets have the same elements.</span></article>
+    <article class="proof-card"><h3>06 · Proof discipline: simulation vs theorem</h3><p class="muted" style="font-size:10px">A program can test every row of a finite truth table or every pair in a finite relation. That proves the property for that specific finite input when the checker is correct. It does not automatically prove a claim about every integer, every graph, or every possible structure.</p><div class="learning-note"><strong>For every experiment, state:</strong> the domain, assumptions, algorithm, limitations, and whether the result is a finite observation, a computational verification, or a general theorem.</div></article>
+  </div>
+
+  <div class="proof-player box" id="proofPlayer">
+    <div>
+      <div class="kicker">Animated proof walkthrough</div><h3 style="font-size:18px;margin:5px 0 10px">Follow a proof one justified step at a time.</h3>
+      <div class="field"><label for="proofSelect">Choose a theorem</label><select class="input" id="proofSelect"><option value="tree">A tree with n vertices has n − 1 edges</option><option value="equivalence">Equivalence classes partition a set</option><option value="series">Finite geometric series formula</option><option value="dijkstra">Dijkstra correctness (non-negative weights)</option></select></div>
+      <div class="actions"><button class="btn primary" id="proofStart">Start proof</button><button class="btn ghost" id="proofAuto">▶ Animate steps</button></div>
+      <p class="hint">Animation reveals logical steps; it does not replace checking each inference. Reduced-motion preference disables automatic playback.</p>
+    </div>
+    <div>
+      <div class="math-formula" id="proofStatement">Theorem: every finite tree with n vertices has exactly n − 1 edges.</div>
+      <div class="proof-progress"><span id="proofProgress"></span></div>
+      <div class="lab-result" id="proofStep" aria-live="polite">Press Start proof to reveal the assumptions and base case.</div>
+      <div class="actions" style="margin-top:10px"><button class="btn secondary" id="proofPrevious" disabled>← Back</button><button class="btn primary" id="proofNext">Next justified step →</button><button class="btn ghost" id="proofFinish">Show complete proof</button></div>
+    </div>
+  </div>
+
+</section>
+<section class="section" id="verification">
+  <div class="section-head"><div><div class="kicker">Quality assurance</div><h2>Mathematical verification desk.</h2></div><p>Run built-in regression and expanded edge-case suites. Reports identify tested cases and skipped dependencies; they are not a substitute for testing every possible input.</p></div>
+  <div class="workspace"><div class="box"><h4>Run mathematical self-tests</h4><p class="muted" style="font-size:10px">Checks logic parsers, set operations, relation properties, mappings, graph algorithms, recurrence formulas, quantifiers, complexity assumptions and SQL engine availability.</p><button class="btn primary" id="testsRun">Run all self-tests</button><div class="result" id="testsSummary" style="margin-top:10px">No tests have been run yet.</div></div><div class="box"><h4>Competition rubric evidence</h4><div class="check-grid"><div class="check-item"><strong>Course coverage</strong>Logic, sets, relations, functions, graphs, combinatorics.</div><div class="check-item"><strong>Definitions & notation</strong>Symbols, formulas, concepts and domain assumptions.</div><div class="check-item"><strong>Reasoning & proofs</strong>Direct, contrapositive, contradiction and induction.</div><div class="check-item"><strong>Worked problems</strong>Calculations, outputs, explanations and examples.</div><div class="check-item"><strong>Algorithmic implementation</strong>BFS, DFS, Dijkstra, Kruskal and greedy coloring.</div><div class="check-item"><strong>Interactive laboratories</strong>Editable finite inputs and calculated results.</div><div class="check-item"><strong>Visualization</strong>Venn, mapping, adjacency views and 3D Canvas models.</div><div class="check-item"><strong>What-if experiments</strong>Change sets, weights, relations and conflicts.</div><div class="check-item"><strong>Real-world applications</strong>Timetabling, routing and database relationships.</div><div class="check-item"><strong>Testing & viva</strong>Regression checks, documentation notes and quiz.</div></div></div></div>
+
+  <div class="box" style="margin-top:14px">
+    <h4>Competition rubric · implementation evidence map</h4>
+    <p class="muted" style="font-size:10px">Use this as a demonstration checklist. The entries identify evidence available in the project; judges assign marks based on the submitted work and your explanation.</p>
+    <div class="rubric-grid">
+      <div class="rubric-item"><b>Course content & coverage</b><span>Logic, sets, relations, functions, graph theory and combinatorics.</span><div class="evidence-tag">Module evidence</div></div>
+      <div class="rubric-item"><b>Definitions & notation</b><span>Mathematical symbols, assumptions, formulas and domain/codomain distinctions.</span><div class="evidence-tag">Reference evidence</div></div>
+      <div class="rubric-item"><b>Reasoning & proofs</b><span>Direct, contrapositive, contradiction, induction and element-wise set proof.</span><div class="evidence-tag">Proof evidence</div></div>
+      <div class="rubric-item"><b>Worked examples</b><span>Step-by-step outputs with explanations, witness examples and edge cases.</span><div class="evidence-tag">Solution evidence</div></div>
+      <div class="rubric-item"><b>Algorithm implementation</b><span>BFS, DFS, Dijkstra, Kruskal and greedy coloring from editable graph data.</span><div class="evidence-tag">Algorithm evidence</div></div>
+      <div class="rubric-item"><b>Interactive laboratories</b><span>Editable propositions, sets, relations, mappings and counting inputs.</span><div class="evidence-tag">Interaction evidence</div></div>
+      <div class="rubric-item"><b>Mathematical visualization</b><span>3D Boolean cube, 3D graph, Venn diagram, relation matrix, mapping and Pascal triangle.</span><div class="evidence-tag">Visual evidence</div></div>
+      <div class="rubric-item"><b>What-if experiments</b><span>Set, relation, function, combinatorics, network and scheduling sensitivity.</span><div class="evidence-tag">Experiment evidence</div></div>
+      <div class="rubric-item"><b>Real-world applications</b><span>Exam scheduling, network routing and student-course relationship modeling.</span><div class="evidence-tag">Application evidence</div></div>
+      <div class="rubric-item"><b>Design & user experience</b><span>Responsive navigation, labelled controls, keyboard support and reduced-motion preference.</span><div class="evidence-tag">UX evidence</div></div>
+      <div class="rubric-item"><b>Originality & innovation</b><span>Integrated simulation studio, judge tour, live experiments and visualization workbench.</span><div class="evidence-tag">Project identity</div></div>
+      <div class="rubric-item"><b>Testing & documentation</b><span>Expanded engine-level regression tests, technical notes, known limitations and viva practice.</span><div class="evidence-tag">QA evidence</div></div>
+    </div>
+  </div>
+
+  <div class="learning-note"><strong>Limitations to disclose honestly:</strong> The graph algorithms operate on finite, user-entered graphs. Greedy graph coloring is not guaranteed to find a minimum coloring. The 3D views use a mathematical 3D projection rendered on Canvas; they do not change the underlying graph structure. The SQL workbench runs an in-memory SQLite database locally in the browser; no remote PostgreSQL or other backend database is connected.</div>
+
+  <div class="box" style="margin-top:14px" id="advancedQA">
+    <div class="section-head" style="margin-bottom:10px"><div><div class="kicker">Expanded QA evidence</div><h3 style="font-size:19px;margin:5px 0">Advanced edge-case test report</h3></div><p>Runs additional checks for predicate logic, recurrence sequences, graph properties, mathematical identities, accessibility hooks and SQL engine availability.</p></div>
+    <div class="actions"><button class="btn primary" id="advancedTestsRun">Run expanded test suite</button><button class="btn secondary" id="downloadTestJson">Download JSON report</button><button class="btn ghost" id="downloadTestCsv">Download CSV report</button></div>
+    <div class="result" id="advancedTestsSummary" role="status" aria-live="polite" style="margin-top:10px">No expanded QA run has been recorded yet.</div>
+    <p class="hint">The report records the tests actually run in this browser session, including any skipped checks. A passing finite test suite is evidence for the tested cases, not a proof of correctness for all possible inputs.</p>
+  </div>
+
+</section>
+<section class="section" id="viva">
+  <div class="section-head"><div><div class="kicker">Competition preparation</div><h2>Viva practice desk.</h2></div><p>Practice explaining mathematical meaning and implementation choices. Choose an answer to receive immediate feedback, then explain the concept aloud in your own words.</p></div>
+  <div class="workspace"><div class="box"><div class="eyebrow">Question <span id="quizNum">01</span></div><h3 id="quizQuestion" style="font-size:18px;margin:12px 0">Loading question...</h3><div class="quiz-options" id="quizOptions"></div><div class="result" id="quizFeedback" style="margin-top:11px">Select an answer to begin.</div><div class="actions"><button class="btn primary" id="quizNext">Next question →</button><span class="pill" id="quizScore">Score: 0 / 0</span></div></div><div class="box"><h4>Suggested judge demonstration flow</h4><ol class="muted" style="font-size:11px;padding-left:18px"><li>Introduce discrete mathematics and the project's purpose.</li><li>Generate a truth table and explain tautology or contingency.</li><li>Modify a set and show the calculated Venn regions.</li><li>Test a relation or function and explain the witness.</li><li>Rotate the graph, run Dijkstra, then play the trace.</li><li>Generate a conflict-free exam timetable using graph coloring.</li><li>Finish with one proof and explain why a simulation is not a universal proof.</li></ol><div class="learning-note"><strong>Viva tip:</strong> Be ready to explain the input format, algorithm, time complexity, edge cases, and one limitation of every major tool.</div><button class="btn secondary" id="judgeTourBtn2" style="margin-top:12px">Start guided judge tour ↗</button></div></div>
+</section>
+<section class="section" id="documentation">
+  <div class="section-head"><div><div class="kicker">Project documentation</div><h2>How the studio is built.</h2></div><p>A client-side learning studio with an optional SQLite WebAssembly SQL workbench. Core mathematics runs locally; the SQL engine library is loaded from a public CDN when the workbench is opened.</p></div>
+  <div class="three-col"><div class="box"><h4>Technology</h4><p class="muted" style="font-size:10px">HTML5, CSS3, vanilla JavaScript, SVG, Canvas and SQLite compiled to WebAssembly (sql.js). Pure JavaScript functions implement discrete structures and algorithms; SQLite executes SQL locally in the browser.</p></div><div class="box"><h4>System design</h4><p class="muted" style="font-size:10px">A modular single-page interface with independent laboratories, shared validation helpers, deterministic example inputs, and responsive layouts.</p></div><div class="box"><h4>Known scope</h4><p class="muted" style="font-size:10px">No account system, cloud persistence or live PostgreSQL connection is included. The SQL workbench uses in-memory SQLite and requires a network connection to load its WebAssembly engine. The physical query-plan slider is illustrative, not an actual PostgreSQL optimizer. The site does not include a general symbolic theorem prover or guaranteed optimal graph-coloring solver.</p></div></div>
+
+  <div class="box" style="margin-top:14px"><h3 style="font-size:17px;margin:0 0 7px">SQL engine and PostgreSQL distinction</h3><p class="muted" style="font-size:11px">The embedded workbench executes real SQLite SQL in the browser using WebAssembly. It demonstrates core relational concepts and common SQL operations, but is not a PostgreSQL server. PostgreSQL-specific features such as identity syntax, some data types, procedural SQL and execution plans must be tested separately in PostgreSQL. Never place production credentials in a static HTML file.</p><p class="muted" style="font-size:11px">The project keeps the learning cycle visible throughout: motivate a problem → formalize requirements → introduce a concept → demonstrate a model → apply it in a laboratory → verify results → explain the evidence.</p></div>
+
+</section>
+</main>
+<footer class="footer shell"><div><strong>DISCRETE MATH STUDIO</strong><br/>CASPAM · BS Artificial Intelligence · Discrete Mathematics</div><div>Created by <strong>Hafiza Bushra Batool</strong><br/>Competition Excellence Edition · 3D visualization, simulations and mathematical verification</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
